@@ -39,6 +39,7 @@
 | [`aidc-rsi-poc`](https://github.com/superaidc/aidc-rsi-poc) | private | RSI bypass PoC：G0–G6 门控、Mem0 隔离；权威 `loop_once.py` md5 **`85c298146411229238b5e90a1e60ac17`**；默认 live-mem0 **未授权** |
 | [`session-memory-poc`](https://github.com/superaidc/session-memory-poc) | private | 会话记忆 / 用户画像旁路：claude-mem + Mem0，只接 LiteLLM `:4100`；V5 起以显式检查点与跨客户端接力为主 |
 | [`.github`](https://github.com/superaidc/.github) | public | 本组织主页与运维手册（你正在看的文档） |
+| [`superaidc-docs`](https://github.com/superaidc/superaidc-docs) | public | 双语产品文档站（中英文）：体系总览、六层引擎、FinOps 账本、RSI 外环与会话检查点的公开口径与内置问答 |
 
 更细的表格与「相关但不迁入」说明见 [`REPO-MAP.md`](../REPO-MAP.md)。日常操作见 [`ORG.md`](../ORG.md)。
 
@@ -129,3 +130,4 @@ git remote -v
 
 - [ORG.md](../ORG.md) — 克隆、端口、分支/提交约定、什么不该进产品仓
 - [REPO-MAP.md](../REPO-MAP.md) — 全仓表 + 相关个人仓说明
+- [`superaidc-docs`](https://github.com/superaidc/superaidc-docs) — 双语产品文档站；公开数字与状态以各仓 README 为准，只收录已公开的口径
